@@ -126,24 +126,17 @@ Outside that, I'm usually somewhere between motorsport, games, music, and a new 
 
 ## TryHackMe
 
-<!-- Keep using your manually updated screenshot here.
-     Replace the image URL with the latest GitHub-hosted screenshot when you update it. -->
 <p align="center">
-      <img width="547" height="357" alt="image" src="https://github.com/user-attachments/assets/c1401b5e-4112-440b-a0c7-0117f390f3c2" />
+  <a href="https://tryhackme.com/p/bhavit">
+    <img src="https://img.shields.io/badge/TryHackMe-bhavit%20%C2%B7%20Top%201%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe profile: bhavit, Top 1%" />
+  </a>
 </p>
-
-<!-- TryHackMe's profile badge did not reliably auto-update for me, so it stays commented out for now.
-     If the service becomes reliable again, uncomment this block.
-<a href="https://tryhackme.com/p/bhavit">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/bhavit.png" alt="TryHackMe Badge" />
-</a>
--->
 
 ## A few milestones
 
 - Co-built **E-TAP** and **RCPT v3**, two deployed security platforms (email forensics and blockchain tracing)
 - Digital Forensics Intern at **Nextechno Gen Pvt. Ltd.** — June to August 2026
-- **TryHackMe Top 1%** in the profile snapshot
+- **TryHackMe Top 1%**
 - **1st place** in the AI/ML track at IIT Delhi TechGyan Hackathon 2025
 - CTF experience including TRIVARNA 2.0, First Shift, Rakshna Recruitment CTF 2026, and KitKat Heist
 
