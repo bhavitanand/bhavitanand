@@ -132,6 +132,13 @@ Outside that, I'm usually somewhere between motorsport, games, music, and a new 
   </a>
 </p>
 
+<!-- TryHackMe's profile badge did not reliably auto-update for me, so it stays commented out for now.
+     If the service becomes reliable again, uncomment this block.
+<a href="https://tryhackme.com/p/bhavit">
+  <img src="https://tryhackme-badges.s3.amazonaws.com/bhavit.png" alt="TryHackMe Badge" />
+</a>
+-->
+
 ## A few milestones
 
 - Co-built **E-TAP** and **RCPT v3**, two deployed security platforms (email forensics and blockchain tracing)
