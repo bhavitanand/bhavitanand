@@ -128,7 +128,7 @@ Outside that, I'm usually somewhere between motorsport, games, music, and a new 
 
 <p align="center">
   <a href="https://tryhackme.com/p/bhavit">
-    <img src="https://cdn-images.tryhackme.com/public-profile/bhavit/badge-dark-86b4bd6dde35.png" alt="bhavit's TryHackMe badge" width="400" />
+    <img src="https://cdn-images.tryhackme.com/public-profile/bhavit/badge-dark-6038ae1defb9.png" alt="bhavit's TryHackMe badge" width="400" />
   </a>
 </p>
 
